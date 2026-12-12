@@ -15,7 +15,12 @@ USER = "Aminark"
 QUERY = f"is:public is:pr is:merged author:{USER} -user:{USER}"
 START = "<!-- contributions:start -->"
 END = "<!-- contributions:end -->"
+FEATURED = 6
 LABELS = {
+    "ant-design/pro-components": "Pro Components",
+    "umijs/umi": "Umi",
+    "aerkalov/ebooklib": "EbookLib",
+    "react-hook-form/react-hook-form": "React Hook Form",
     "ant-design/ant-design": "Ant Design",
     "alibaba/hooks": "ahooks",
     "baomidou/mybatis-plus": "MyBatis-Plus",
@@ -70,19 +75,87 @@ def fetch_contributions(fetch=request_page):
     return counts
 
 
+def pulls_url(repo):
+    return f"https://github.com/{repo}/pulls?" + urlencode(
+        {"q": f"is:pr is:merged author:{USER}"})
+
+
+def pull_link(repo, content):
+    return (f'<a href="{pulls_url(repo)}" title="Merged PRs in {repo}">'
+            f'{content}</a>')
+
+
+def project_name(repo):
+    return LABELS.get(repo, repo.split("/")[1])
+
+
+def pr_count(value):
+    return f"{value} PR" if value == 1 else f"{value} PRs"
+
+
+def bar(count, peak, width=46):
+    # One shared scale with eighth-block precision. A tiny nonzero count stays visible.
+    units = max(1, round(count * width * 8 / peak))
+    full, fraction = divmod(units, 8)
+    return "█" * full + ("▏▎▍▌▋▊▉"[fraction - 1] if fraction else "")
+
+
+def ranking(repos, counts):
+    names = [project_name(repo) for repo in repos]
+    label_width = max(map(len, names))
+    count_width = max(len(pr_count(counts[repo])) for repo in repos)
+    peak = max(counts[repo] for repo in repos)
+    rows = []
+    for repo, name in zip(repos, names):
+        value = pr_count(counts[repo])
+        link = pull_link(repo, f"<strong>{value}</strong>")
+        padding = " " * (count_width - len(value))
+        meter = (f'<a href="https://github.com/{repo}" aria-label="{name} repository" '
+                 f'title="{repo}">{bar(counts[repo], peak)}</a>')
+        rows.append(f'<strong>{name.ljust(label_width)}</strong>    {padding}{link}    {meter}')
+    return "<pre>" + "\n".join(rows) + "</pre>"
+
+
+def project_grid(repos, counts):
+    columns = 2
+    rows = ["<table>"]
+    for start in range(0, len(repos), columns):
+        group = repos[start:start + columns]
+        rows.append("  <tr>")
+        for repo in group:
+            name = (project_name(repo).replace("Components", "Compo&shy;nents")
+                    .replace("huggingface.js", "hugging<wbr>face.js"))
+            value = pull_link(repo, counts[repo])
+            size = 'width="840" colspan="2"' if len(group) == 1 else 'width="420"'
+            rows.append(f'    <td {size} valign="top">{name} {value}</td>')
+        rows.append("  </tr>")
+    rows.append("</table>")
+    return "\n".join(rows)
+
+
 def render_section(counts, day):
     search_url = "https://github.com/search?" + urlencode({"q": QUERY, "type": "pullrequests"})
-    rows = ["| Project | Merged PRs |", "| :--- | ---: |"]
-    for repo in sorted(counts, key=lambda repo: (-counts[repo], repo)):
-        pulls_url = f"https://github.com/{repo}/pulls?" + urlencode(
-            {"q": f"is:pr is:merged author:{USER}"})
-        rows.append(f"| [{LABELS.get(repo, repo)}](https://github.com/{repo})"
-                    f" | [{counts[repo]}]({pulls_url}) |")
-    return (f"{START}\n"
-            f"[**{sum(counts.values())} merged PRs**]({search_url})"
-            f" · **{len(counts)} projects**\n\n"
-            + "\n".join(rows) + "\n"
-            + f"<!-- refreshed: {day} -->\n{END}")
+    ranked = sorted(counts, key=lambda repo: (-counts[repo], repo))
+    total = sum(counts.values())
+    merged = "merged PR" if total == 1 else "merged PRs"
+    projects = "project" if len(ranked) == 1 else "projects"
+    blocks = [
+        START,
+        f"**Open source** · [**{total} {merged}**]({search_url}) · {len(ranked)} {projects}",
+    ]
+    if ranked:
+        blocks.append(ranking(ranked[:FEATURED], counts))
+    others = ranked[FEATURED:]
+    if others:
+        count = sum(counts[repo] for repo in others)
+        projects = "project" if len(others) == 1 else "projects"
+        blocks.append(
+            f"<details>\n<summary>{len(others)} more {projects} · {pr_count(count)}</summary>\n\n"
+            + project_grid(others, counts)
+            + "\n\n</details>"
+        )
+    blocks.append(f"<!-- refreshed: {day} -->\n{END}")
+    return "\n\n".join(blocks)
 
 
 def update_readme(path, counts, day):
