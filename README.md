@@ -1,10 +1,10 @@
 <!-- contributions:start -->
 
-**Open source** · [**230 merged PRs**](https://github.com/search?q=is%3Apublic+is%3Apr+is%3Amerged+author%3AAminark+-user%3AAminark&type=pullrequests) · 19 projects
+**Open source** · [**241 merged PRs**](https://github.com/search?q=is%3Apublic+is%3Apr+is%3Amerged+author%3AAminark+-user%3AAminark&type=pullrequests) · 19 projects
 
 <pre><strong>Spring Boot Admin</strong>    <a href="https://github.com/codecentric/spring-boot-admin/pulls?q=is%3Apr+is%3Amerged+author%3AAminark" title="Merged PRs in codecentric/spring-boot-admin"><strong>76 PRs</strong></a>    <a href="https://github.com/codecentric/spring-boot-admin" aria-label="Spring Boot Admin repository" title="codecentric/spring-boot-admin">██████████████████████████████████████████████</a>
-<strong>MyBatis-Plus     </strong>    <a href="https://github.com/baomidou/mybatis-plus/pulls?q=is%3Apr+is%3Amerged+author%3AAminark" title="Merged PRs in baomidou/mybatis-plus"><strong>70 PRs</strong></a>    <a href="https://github.com/baomidou/mybatis-plus" aria-label="MyBatis-Plus repository" title="baomidou/mybatis-plus">██████████████████████████████████████████▍</a>
-<strong>Ant Design       </strong>    <a href="https://github.com/ant-design/ant-design/pulls?q=is%3Apr+is%3Amerged+author%3AAminark" title="Merged PRs in ant-design/ant-design"><strong>15 PRs</strong></a>    <a href="https://github.com/ant-design/ant-design" aria-label="Ant Design repository" title="ant-design/ant-design">█████████▏</a>
+<strong>MyBatis-Plus     </strong>    <a href="https://github.com/baomidou/mybatis-plus/pulls?q=is%3Apr+is%3Amerged+author%3AAminark" title="Merged PRs in baomidou/mybatis-plus"><strong>73 PRs</strong></a>    <a href="https://github.com/baomidou/mybatis-plus" aria-label="MyBatis-Plus repository" title="baomidou/mybatis-plus">████████████████████████████████████████████▏</a>
+<strong>Ant Design       </strong>    <a href="https://github.com/ant-design/ant-design/pulls?q=is%3Apr+is%3Amerged+author%3AAminark" title="Merged PRs in ant-design/ant-design"><strong>23 PRs</strong></a>    <a href="https://github.com/ant-design/ant-design" aria-label="Ant Design repository" title="ant-design/ant-design">█████████████▉</a>
 <strong>ahooks           </strong>    <a href="https://github.com/alibaba/hooks/pulls?q=is%3Apr+is%3Amerged+author%3AAminark" title="Merged PRs in alibaba/hooks"><strong>11 PRs</strong></a>    <a href="https://github.com/alibaba/hooks" aria-label="ahooks repository" title="alibaba/hooks">██████▋</a>
 <strong>Pro Components   </strong>     <a href="https://github.com/ant-design/pro-components/pulls?q=is%3Apr+is%3Amerged+author%3AAminark" title="Merged PRs in ant-design/pro-components"><strong>9 PRs</strong></a>    <a href="https://github.com/ant-design/pro-components" aria-label="Pro Components repository" title="ant-design/pro-components">█████▌</a>
 <strong>JSqlParser       </strong>     <a href="https://github.com/JSQLParser/JSqlParser/pulls?q=is%3Apr+is%3Amerged+author%3AAminark" title="Merged PRs in JSQLParser/JSqlParser"><strong>7 PRs</strong></a>    <a href="https://github.com/JSQLParser/JSqlParser" aria-label="JSqlParser repository" title="JSQLParser/JSqlParser">████▎</a></pre>
@@ -44,5 +44,5 @@
 
 </details>
 
-<!-- refreshed: 2026-12-13 -->
+<!-- refreshed: 2026-12-14 -->
 <!-- contributions:end -->
