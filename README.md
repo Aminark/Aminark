@@ -1,6 +1,6 @@
 <!-- contributions:start -->
 
-**Open source** · [**241 merged PRs**](https://github.com/search?q=is%3Apublic+is%3Apr+is%3Amerged+author%3AAminark+-user%3AAminark&type=pullrequests) · 19 projects
+**Open source** · [**244 merged PRs**](https://github.com/search?q=is%3Apublic+is%3Apr+is%3Amerged+author%3AAminark+-user%3AAminark&type=pullrequests) · 20 projects
 
 <pre><strong>Spring Boot Admin</strong>    <a href="https://github.com/codecentric/spring-boot-admin/pulls?q=is%3Apr+is%3Amerged+author%3AAminark" title="Merged PRs in codecentric/spring-boot-admin"><strong>76 PRs</strong></a>    <a href="https://github.com/codecentric/spring-boot-admin" aria-label="Spring Boot Admin repository" title="codecentric/spring-boot-admin">██████████████████████████████████████████████</a>
 <strong>MyBatis-Plus     </strong>    <a href="https://github.com/baomidou/mybatis-plus/pulls?q=is%3Apr+is%3Amerged+author%3AAminark" title="Merged PRs in baomidou/mybatis-plus"><strong>73 PRs</strong></a>    <a href="https://github.com/baomidou/mybatis-plus" aria-label="MyBatis-Plus repository" title="baomidou/mybatis-plus">████████████████████████████████████████████▏</a>
@@ -10,7 +10,7 @@
 <strong>JSqlParser       </strong>     <a href="https://github.com/JSQLParser/JSqlParser/pulls?q=is%3Apr+is%3Amerged+author%3AAminark" title="Merged PRs in JSQLParser/JSqlParser"><strong>7 PRs</strong></a>    <a href="https://github.com/JSQLParser/JSqlParser" aria-label="JSqlParser repository" title="JSQLParser/JSqlParser">████▎</a></pre>
 
 <details>
-<summary>13 more projects · 42 PRs</summary>
+<summary>14 more projects · 45 PRs</summary>
 
 <table>
   <tr>
@@ -30,19 +30,20 @@
     <td width="420" valign="top">React Hook Form <a href="https://github.com/react-hook-form/react-hook-form/pulls?q=is%3Apr+is%3Amerged+author%3AAminark" title="Merged PRs in react-hook-form/react-hook-form">3</a></td>
   </tr>
   <tr>
+    <td width="420" valign="top">go-redis <a href="https://github.com/redis/go-redis/pulls?q=is%3Apr+is%3Amerged+author%3AAminark" title="Merged PRs in redis/go-redis">3</a></td>
     <td width="420" valign="top">Apache Commons Lang <a href="https://github.com/apache/commons-lang/pulls?q=is%3Apr+is%3Amerged+author%3AAminark" title="Merged PRs in apache/commons-lang">1</a></td>
+  </tr>
+  <tr>
     <td width="420" valign="top">hugging<wbr>face.js <a href="https://github.com/huggingface/huggingface.js/pulls?q=is%3Apr+is%3Amerged+author%3AAminark" title="Merged PRs in huggingface/huggingface.js">1</a></td>
-  </tr>
-  <tr>
     <td width="420" valign="top">omlx <a href="https://github.com/jundot/omlx/pulls?q=is%3Apr+is%3Amerged+author%3AAminark" title="Merged PRs in jundot/omlx">1</a></td>
-    <td width="420" valign="top">python-json-patch <a href="https://github.com/stefankoegl/python-json-patch/pulls?q=is%3Apr+is%3Amerged+author%3AAminark" title="Merged PRs in stefankoegl/python-json-patch">1</a></td>
   </tr>
   <tr>
-    <td width="840" colspan="2" valign="top">ZIPFoundation <a href="https://github.com/weichsel/ZIPFoundation/pulls?q=is%3Apr+is%3Amerged+author%3AAminark" title="Merged PRs in weichsel/ZIPFoundation">1</a></td>
+    <td width="420" valign="top">python-json-patch <a href="https://github.com/stefankoegl/python-json-patch/pulls?q=is%3Apr+is%3Amerged+author%3AAminark" title="Merged PRs in stefankoegl/python-json-patch">1</a></td>
+    <td width="420" valign="top">ZIPFoundation <a href="https://github.com/weichsel/ZIPFoundation/pulls?q=is%3Apr+is%3Amerged+author%3AAminark" title="Merged PRs in weichsel/ZIPFoundation">1</a></td>
   </tr>
 </table>
 
 </details>
 
-<!-- refreshed: 2026-12-14 -->
+<!-- refreshed: 2026-12-15 -->
 <!-- contributions:end -->
