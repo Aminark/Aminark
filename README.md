@@ -1,6 +1,6 @@
 <!-- contributions:start -->
 
-**Open source** · [**254 merged PRs**](https://github.com/search?q=is%3Apublic+is%3Apr+is%3Amerged+author%3AAminark+-user%3AAminark&type=pullrequests) · 21 projects
+**Open source** · [**255 merged PRs**](https://github.com/search?q=is%3Apublic+is%3Apr+is%3Amerged+author%3AAminark+-user%3AAminark&type=pullrequests) · 21 projects
 
 <pre><strong>MyBatis-Plus     </strong>    <a href="https://github.com/baomidou/mybatis-plus/pulls?q=is%3Apr+is%3Amerged+author%3AAminark" title="Merged PRs in baomidou/mybatis-plus"><strong>77 PRs</strong></a>    <a href="https://github.com/baomidou/mybatis-plus" aria-label="MyBatis-Plus repository" title="baomidou/mybatis-plus">██████████████████████████████████████████████</a>
 <strong>Spring Boot Admin</strong>    <a href="https://github.com/codecentric/spring-boot-admin/pulls?q=is%3Apr+is%3Amerged+author%3AAminark" title="Merged PRs in codecentric/spring-boot-admin"><strong>76 PRs</strong></a>    <a href="https://github.com/codecentric/spring-boot-admin" aria-label="Spring Boot Admin repository" title="codecentric/spring-boot-admin">█████████████████████████████████████████████▍</a>
@@ -10,7 +10,7 @@
 <strong>JSqlParser       </strong>     <a href="https://github.com/JSQLParser/JSqlParser/pulls?q=is%3Apr+is%3Amerged+author%3AAminark" title="Merged PRs in JSQLParser/JSqlParser"><strong>7 PRs</strong></a>    <a href="https://github.com/JSQLParser/JSqlParser" aria-label="JSqlParser repository" title="JSQLParser/JSqlParser">████▏</a></pre>
 
 <details>
-<summary>15 more projects · 51 PRs</summary>
+<summary>15 more projects · 52 PRs</summary>
 
 <table>
   <tr>
@@ -22,8 +22,8 @@
     <td width="420" valign="top">feign <a href="https://github.com/OpenFeign/feign/pulls?q=is%3Apr+is%3Amerged+author%3AAminark" title="Merged PRs in OpenFeign/feign">5</a></td>
   </tr>
   <tr>
+    <td width="420" valign="top">SwiftFormat <a href="https://github.com/nicklockwood/SwiftFormat/pulls?q=is%3Apr+is%3Amerged+author%3AAminark" title="Merged PRs in nicklockwood/SwiftFormat">5</a></td>
     <td width="420" valign="top">SwiftSoup <a href="https://github.com/scinfu/SwiftSoup/pulls?q=is%3Apr+is%3Amerged+author%3AAminark" title="Merged PRs in scinfu/SwiftSoup">5</a></td>
-    <td width="420" valign="top">SwiftFormat <a href="https://github.com/nicklockwood/SwiftFormat/pulls?q=is%3Apr+is%3Amerged+author%3AAminark" title="Merged PRs in nicklockwood/SwiftFormat">4</a></td>
   </tr>
   <tr>
     <td width="420" valign="top">go-redis <a href="https://github.com/redis/go-redis/pulls?q=is%3Apr+is%3Amerged+author%3AAminark" title="Merged PRs in redis/go-redis">4</a></td>
