@@ -1,6 +1,6 @@
 <!-- contributions:start -->
 
-**Open source** · [**300 merged PRs**](https://github.com/search?q=is%3Apublic+is%3Apr+is%3Amerged+author%3AAminark+-user%3AAminark&type=pullrequests) · 22 projects
+**Open source** · [**301 merged PRs**](https://github.com/search?q=is%3Apublic+is%3Apr+is%3Amerged+author%3AAminark+-user%3AAminark&type=pullrequests) · 23 projects
 
 <pre><strong>MyBatis-Plus               </strong>    <a href="https://github.com/baomidou/mybatis-plus/pulls?q=is%3Apr+is%3Amerged+author%3AAminark" title="Merged PRs in baomidou/mybatis-plus"><strong>79 PRs</strong></a>    <a href="https://github.com/baomidou/mybatis-plus" aria-label="MyBatis-Plus repository" title="baomidou/mybatis-plus">██████████████████████████████████████████████</a>
 <strong>Spring Boot Admin          </strong>    <a href="https://github.com/codecentric/spring-boot-admin/pulls?q=is%3Apr+is%3Amerged+author%3AAminark" title="Merged PRs in codecentric/spring-boot-admin"><strong>76 PRs</strong></a>    <a href="https://github.com/codecentric/spring-boot-admin" aria-label="Spring Boot Admin repository" title="codecentric/spring-boot-admin">████████████████████████████████████████████▎</a>
@@ -10,7 +10,7 @@
 <strong>OPPO-Pad-Mini-macOS-Release</strong>    <a href="https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release/pulls?q=is%3Apr+is%3Amerged+author%3AAminark" title="Merged PRs in GuangYiDing/OPPO-Pad-Mini-macOS-Release"><strong>16 PRs</strong></a>    <a href="https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release" aria-label="OPPO-Pad-Mini-macOS-Release repository" title="GuangYiDing/OPPO-Pad-Mini-macOS-Release">█████████▍</a></pre>
 
 <details>
-<summary>16 more projects · 63 PRs</summary>
+<summary>17 more projects · 64 PRs</summary>
 
 <table>
   <tr>
@@ -38,16 +38,19 @@
     <td width="420" valign="top">Apache Commons Lang <a href="https://github.com/apache/commons-lang/pulls?q=is%3Apr+is%3Amerged+author%3AAminark" title="Merged PRs in apache/commons-lang">1</a></td>
   </tr>
   <tr>
+    <td width="420" valign="top">arco-design-vue <a href="https://github.com/arco-design/arco-design-vue/pulls?q=is%3Apr+is%3Amerged+author%3AAminark" title="Merged PRs in arco-design/arco-design-vue">1</a></td>
     <td width="420" valign="top">hugging<wbr>face.js <a href="https://github.com/huggingface/huggingface.js/pulls?q=is%3Apr+is%3Amerged+author%3AAminark" title="Merged PRs in huggingface/huggingface.js">1</a></td>
-    <td width="420" valign="top">omlx <a href="https://github.com/jundot/omlx/pulls?q=is%3Apr+is%3Amerged+author%3AAminark" title="Merged PRs in jundot/omlx">1</a></td>
   </tr>
   <tr>
+    <td width="420" valign="top">omlx <a href="https://github.com/jundot/omlx/pulls?q=is%3Apr+is%3Amerged+author%3AAminark" title="Merged PRs in jundot/omlx">1</a></td>
     <td width="420" valign="top">python-json-patch <a href="https://github.com/stefankoegl/python-json-patch/pulls?q=is%3Apr+is%3Amerged+author%3AAminark" title="Merged PRs in stefankoegl/python-json-patch">1</a></td>
-    <td width="420" valign="top">ZIPFoundation <a href="https://github.com/weichsel/ZIPFoundation/pulls?q=is%3Apr+is%3Amerged+author%3AAminark" title="Merged PRs in weichsel/ZIPFoundation">1</a></td>
+  </tr>
+  <tr>
+    <td width="840" colspan="2" valign="top">ZIPFoundation <a href="https://github.com/weichsel/ZIPFoundation/pulls?q=is%3Apr+is%3Amerged+author%3AAminark" title="Merged PRs in weichsel/ZIPFoundation">1</a></td>
   </tr>
 </table>
 
 </details>
 
-<!-- refreshed: 2026-12-31 -->
+<!-- refreshed: 2027-01-01 -->
 <!-- contributions:end -->
